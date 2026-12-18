@@ -1,3 +1,7 @@
+> **HISTORICAL / SUPERSEDED (2026-12-11):** This note was written on 2026-04-04 against **ClearView v3.3**. Several claims used here — including "frequency" as the physical mechanism of divine speech, "source code / compilation" treated as literal mechanism rather than loose analogy, and Roman-numeral thesis numbers ("Thesis VI") — were **explicitly retracted or demoted in `ClearView_v4_0.md` §15 and §21**. Kept here as provenance history; do not cite as current ClearView v4.0 analysis.
+
+---
+
 # Words of Jesus × ClearView — Convergence Analysis
 ## Date: 2026-04-04
 ## Context: Written with all 329 WoJ passages + full ClearView v3.3 loaded simultaneously. Claude identified structural convergences visible only when both datasets are viewed together.
