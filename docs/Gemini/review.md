@@ -68,7 +68,7 @@ Additionally, **42 passages** contain ellipses (`...`) in `modern_english` where
 
 ### Finding 4 (Medium): Stale `docs/project-spec.md` & Exposed Internal Database ID
 - `docs/project-spec.md` still reads *"As of Apr 5 2026: 321 passages total... REMAINING: Rev 2-3 letters 2-6, additional Acts sayings... AUDIT NEEDED"*, even though the dataset is at 329 passages and all three audits (`docs/audits/`) are complete.
-- **Security hygiene:** `docs/project-spec.md` line 39 exposes an internal PupPad/Supabase project reference ID (`fceczzatpuvucfsjxrgw`). Scrub that line before any public release.
+- **Security hygiene:** `docs/project-spec.md` line 39 exposes an internal PupPad/Supabase project reference ID (scrubbed). Scrub that line before any public release.
 - **`data/books.json`:** All 27 NT books are present, but none carries a populated `passage_count` field (if downstream UI code expects counts from `books.json`, populate them mechanically from `passages.jsonl`).
 
 ---
@@ -100,7 +100,7 @@ Keep `data/passages.jsonl` immutable as the audited primary source. Add a separa
 | Priority | Item | Effort |
 |---|---|---|
 | **P0** | Archive or rewrite `docs/notes/clearview-convergence.md` to remove retracted v3.3 frequency/source-code claims | 20 min |
-| **P0** | Scrub internal DB project ID (`fceczzatpuvucfsjxrgw`) from `docs/project-spec.md` and update its stale status block | 5 min |
+| **P0** | Scrub internal DB project ID from `docs/project-spec.md` and update its stale status block | 5 min |
 | **P1** | Resolve the 119/109 narrator-framing inconsistency (either clean `spoken_text` enrichment or direct cleanup + README clarification of `...`) | 1–2 hrs |
 | **P1** | Add transparent 1-paragraph TR/KJV rationale to `README.md` | 10 min |
 | **P2** | Decide on Acts 20:35, 1 Cor 11:24–25, 2 Cor 12:9 (add or scope explicitly) | 15 min |

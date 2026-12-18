@@ -2,7 +2,7 @@
 
 **Status:** current, 2026-12-11. Compact dependency-ordered phases for enrichment completion and corpus freeze.
 **Author:** Gemini (Neon) · **Gate:** the owner (Scotty) · **Supersedes:** none.
-**Read first:** `docs/northstar.md` (invariants 1–5), then `docs/architecture.md`.
+**Read first:** `docs/northstar.md` (invariants 1–6), then `docs/architecture.md`.
 
 ---
 
@@ -33,7 +33,7 @@ Phases are dependency-ordered with checkable exit gates. Work orders follow `rep
 
 ### P2 — Remaining Verification, OT Echo Expansion & Scope Decision (Next)
 
-**Goal:** Promote remaining `draft` rows (`222`) to `verified` as needed, expand Old Testament echoes (`ot_echo`) across Luke and John, resolve open question #1 (Acts 20:35, 1 Cor 11:24–25, 2 Cor 12:9), and merge PR into upstream `main`.
+**Goal:** Promote remaining `draft` rows (`207`) to `verified` as needed, expand Old Testament echoes (`ot_echo`) across Luke and John, resolve open question #1 (Acts 20:35, 1 Cor 11:24–25, 2 Cor 12:9), and merge PR into upstream `main`.
 **Depends on:** P1.
 
 **Exit gate**
@@ -47,7 +47,7 @@ Phases are dependency-ordered with checkable exit gates. Work orders follow `rep
 |---|---|---|
 | **P0** | 329 passages compiled and three-layer audited | Complete |
 | **P1** | v3.3 note archived; DB ID scrubbed; TR rationale added; `tools/enrich.py` + `curated_overrides.json` + `enrichments.jsonl` at 329/329 clean `spoken_text` | PR merge into upstream `main` |
-| **P2** | Steering docs (`northstar.md`, `architecture.md`, `roadmap.md`) drafted and synced; OT echoes expanded to `84` (`122` verified, `207` draft, `91` ClearView v4.0 links) | Owner ruling on Acts 20:35 / 1–2 Cor; owner ratification; PR merge |
+| **P2** | Steering docs (`northstar.md`, `architecture.md`, `roadmap.md`) drafted and synced; OT echoes expanded to `105` (`122` verified, `207` draft, `91` ClearView v4.0 links) | Owner ruling on Acts 20:35 / 1–2 Cor; owner ratification; PR merge |
 
 ## 4. Amendments
 

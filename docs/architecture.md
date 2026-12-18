@@ -2,7 +2,7 @@
 
 **Status:** current, 2026-12-11. Compact architecture for the audited 329-passage dataset and its non-destructive enrichment pipeline.
 **Author:** Gemini (Neon) · **Gate:** the owner (Scotty) · **Supersedes:** none (`docs/project-spec.md` is preserved as historical input).
-**Read first:** `docs/northstar.md` (defines invariants 1–5). Sequencing lives in `docs/roadmap.md`.
+**Read first:** `docs/northstar.md` (defines invariants 1–6). Sequencing lives in `docs/roadmap.md`.
 
 ---
 
@@ -20,7 +20,7 @@ Measured on Precision (`review/WordsOfJesus`) on 2026-12-11 with Python 3.12.3:
 | Enrichment parity (`python tools/enrich.py validate`) | `OK: 329/329 enrichment records valid and bound 1:1 to data/passages.jsonl.` |
 | Curation status (`python tools/enrich.py stats`) | `122` verified, `207` draft, `0` scaffold |
 | Clean `spoken_text` coverage | `329/329` (100%; `116` narrator-framed rows stripped cleanly; `0` remaining manual gaps) |
-| Linked enrichments | `12/12` misunderstandings, `84` OT echoes, `91` ClearView v4.0 passage links |
+| Linked enrichments | `12/12` misunderstandings, `105` OT echoes, `91` ClearView v4.0 passage links |
 | Remaining `[VERIFY]` flags in `passages.jsonl` | `0` |
 | Stale v3.3 convergence note | Archived to `docs/history/clearview-convergence-v3_3.md` |
 | Internal DB project ID in `docs/project-spec.md` | Scrubbed |

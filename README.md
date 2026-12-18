@@ -8,7 +8,7 @@
 
 | Path | What it owns |
 |---|---|
-| [`docs/northstar.md`](docs/northstar.md) | Why this corpus exists and the five numbered invariants that govern it. |
+| [`docs/northstar.md`](docs/northstar.md) | Why this corpus exists and the six numbered invariants that govern it. |
 | [`docs/architecture.md`](docs/architecture.md) | Measured ground truth, immutable-primary + enrichment pipeline, and open questions. |
 | [`docs/roadmap.md`](docs/roadmap.md) | Dependency-ordered phases (P0–P2), exit gates, and reconciliation. |
 

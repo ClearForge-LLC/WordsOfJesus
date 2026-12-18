@@ -53,7 +53,7 @@ Numbered, because work orders and `architecture.md` cite them by number; no numb
 
 | Date | Section | Change | Rationale |
 |---|---|---|---|
-| 2026-12-11 | — | Initial northstar authored | Captured the corpus's five hard invariants after completing the P0/P1 audit cleanups and 329/329 `spoken_text` curation. |
+| 2026-12-11 | — | Initial northstar authored | Captured the corpus's six hard invariants after completing the P0/P1 audit cleanups and 329/329 `spoken_text` curation. |
 
 ## 8. Provenance
 
