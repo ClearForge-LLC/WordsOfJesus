@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "enrichments.schema.json",
+  "title": "WordsOfJesus Passage Enrichment Record",
+  "description": "Non-destructive reading, audio, and cross-reference metadata for one passage in data/passages.jsonl. Keyed 1:1 by passage_id and cross-checked by reference so primary audited text remains immutable.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "passage_id",
+    "reference",
+    "arc_phase",
+    "audiences",
+    "spoken_text",
+    "has_narrator_framing",
+    "has_elision",
+    "misunderstanding_id",
+    "clearview_sections",
+    "key_terms",
+    "ot_echo",
+    "status"
+  ],
+  "properties": {
+    "passage_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "description": "Exact UUID matching data/passages.jsonl id."
+    },
+    "reference": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Exact reference string matching data/passages.jsonl reference (prevents ID/passage drift)."
+    },
+    "arc_phase": {
+      "type": ["string", "null"],
+      "enum": ["invitation", "urgency", "grief", "tenderness", "ascended", null],
+      "description": "Emotional movement in docs/one-thing.md §6. Null only while status is scaffold."
+    },
+    "audiences": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "crowds",
+          "disciples",
+          "religious_leaders",
+          "individuals",
+          "churches",
+          "father",
+          "demons_or_nature"
+        ]
+      },
+      "description": "Who was in the room (docs/one-thing.md §5). Must be non-empty once status is verified."
+    },
+    "spoken_text": {
+      "type": ["string", "null"],
+      "description": "Uninterrupted modern English direct speech stripped of third-person narrator framing for the continuous reader and audio track. Required (non-empty) when status is verified."
+    },
+    "has_narrator_framing": {
+      "type": "boolean",
+      "description": "Mechanically detected flag: true when passages.jsonl modern_english contains narrator speech tags (e.g., 'Jesus said to them') that need stripping for spoken_text."
+    },
+    "has_elision": {
+      "type": "boolean",
+      "description": "Mechanically detected flag: true when passages.jsonl modern_english contains '...' where intermediate dialogue/narrative was elided."
+    },
+    "misunderstanding_id": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 12,
+      "description": "Optional 1..12 link to docs/notes/misunderstandings-and-hidden-themes.md."
+    },
+    "clearview_sections": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 19
+      },
+      "description": "Cross-referenced section numbers in GalacticChristianity/clearview/ClearView_v4_0.md."
+    },
+    "key_terms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["greek", "transliteration", "gloss"],
+        "properties": {
+          "greek": { "type": "string", "minLength": 1 },
+          "transliteration": { "type": "string", "minLength": 1 },
+          "gloss": { "type": "string", "minLength": 1 }
+        }
+      },
+      "description": "Load-bearing Greek terms surfaced as inline popovers in the interactive reader."
+    },
+    "ot_echo": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["reference", "note"],
+      "properties": {
+        "reference": { "type": "string", "minLength": 1 },
+        "note": { "type": "string", "minLength": 1 }
+      },
+      "description": "Old Testament hyperlink embedded in Jesus's words (e.g., Psalm 22, Isaiah 61, Daniel 7)."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["scaffold", "draft", "verified"],
+      "description": "Curation state. Only 'verified' rows are treated as human-audited by downstream UI/audio builds."
+    }
+  }
+}
