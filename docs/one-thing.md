@@ -64,7 +64,7 @@ This is a proposed synthesis, not a substitute for his words. The Lord's Prayer 
 
 Start with Mark 1:15, then read a Gospel in its own narrative setting. Compare the modern rendering with KJV and TR Greek; where the reading is condensed, consult the full biblical passage. The three source layers preserve the audited corpus, not a claim that every selection is exhaustive or free of editorial decisions.
 
-Then compare the notes in docs/notes/misunderstandings-and-hidden-themes.md and test this guide against the passages it invokes. Pay particular attention to places where your reading differs from ours. Agreement with the framework is not the aim; looking honestly at the text is.
+Then compare the notes in `docs/notes/misunderstandings-and-hidden-themes.md` and test this guide against the passages it invokes. Pay particular attention to places where your reading differs from ours. Agreement with the framework is not the aim; looking honestly at the text is.
 
 ---
 
