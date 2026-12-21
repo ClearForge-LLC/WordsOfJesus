@@ -1,89 +1,71 @@
 # One Thing
 
-## What Jesus was actually saying, read all at once
+## A reading of the King and His Kingdom
 
-*Written from the 329 passages in this repository — everything he is recorded as saying, in order, with the narrative removed.*
+*An editorial reading of 329 curated passages in canonical order, with selected parallel accounts consolidated and some dialogue condensed. The three primary-text layers remain available to check the reading.*
 
 ---
 
-Most people meet the words of Jesus one verse at a time. A line on a card, a sentence in a sermon, a fragment quoted in an argument. Read that way, he can sound like a collection of sayings: some comforting, some severe, some puzzling, arranged by whoever is quoting him.
+Most people meet the words of Jesus one verse at a time: a line on a card, a sentence in a sermon, a fragment quoted in an argument. Read larger passages together, in their Gospel contexts, and a pattern becomes visible.
 
-Read all at once — every recorded word, in sequence, with the surrounding story set aside — something else appears. He is not a collection of sayings. He is saying one thing, from beginning to end, in three registers, to three audiences, with rising urgency and a single hinge in the middle. This document is an attempt to describe that one thing plainly.
+**[I]** The King and His Kingdom provide a thread through Jesus' teaching, his actions, his death and resurrection, and the life he calls people into. This is a way of reading the material, not an assertion that the word *kingdom* outranks every other word, or that Jesus had only one topic. It is an invitation to test that reading against the text.
 
 ## 1. The subject is the Kingdom
 
-Strip everything down to his own words and the word that dominates is not *salvation*, not *heaven*, not *sin*, not *love*. It is **kingdom** — the kingdom of God, the kingdom of heaven. He opens with it: "Repent, for the kingdom of heaven is at hand" (Matthew 4:17). The parables are explanations of it — seed, leaven, treasure, pearl, net, wedding feast, vineyard. The Sermon on the Mount is its ethics. The healings are demonstrations of it: "if I cast out demons by the Spirit of God, then the kingdom of God has come upon you" (Matthew 12:28). The warnings are about being left outside it. The commission is an order to extend it. Even the letters to the seven churches at the end of the Bible are a king addressing his outposts.
+**[E]** Mark begins Jesus' public proclamation with the nearness of God's kingdom and a call to repent and believe the good news (Mark 1:14–15). Jesus teaches his disciples to pray for God's kingdom to come and his will to be done on earth as in heaven (Matthew 6:9–13). In Matthew 12:28 he connects casting out demons by God's Spirit with the kingdom arriving. In Luke 4:18–21 he reads Isaiah's promise of good news, release and restoration and announces its fulfillment.
 
-What he means by it is not a place and not a political program. It is *God's rule, arriving* — God's authority reasserting itself in a world that wandered from it, beginning in the person who is speaking. That is why he can say it is "at hand," and "among you," and still teach people to pray "your kingdom come." It has arrived in him. It is still coming through those who receive him.
+**[I]** Read together, these passages suggest God's reign arriving in and through Jesus, already present but still awaited in fullness. The parables open its meaning, the Sermon on the Mount describes life under it, and the healing and deliverance stories give it concrete expression. Salvation, judgment, love, righteousness and eternal life are not competing themes to be discarded; they belong within this wider story.
 
-## 2. He says who he is, and he says it more and more
+## 2. The identity of the King
 
-Isolate the claims he makes about himself and read them in order. Early: the kingdom is near. Then: "the Son of Man has authority on earth to forgive sins" (Mark 2:10). Then: "before Abraham was, I am" (John 8:58). Then: "I and the Father are one" (John 10:30); "whoever has seen me has seen the Father" (John 14:9). And after the resurrection: "All authority in heaven and on earth has been given to me" (Matthew 28:18).
+**[E]** Jesus claims authority to forgive sins (Mark 2:10), speaks of his relationship with the Father (John 8:58; 10:30; 14:9), and commissions disciples on the basis of his authority in heaven and earth (Matthew 28:18–20).
 
-That is a straight line from announcement to total claim. He never softens it and never retracts it. Which is why the old escape hatch — "a great moral teacher, nothing more" — does not survive the corpus. A great moral teacher does not say *before Abraham was, I am*. Read together, his words force the question his contemporaries kept asking: *who is this?* He either is what he says he is, or he is something much darker than a good rabbi. He does not leave room in between.
+**[I]** Taken together, these claims invite a far deeper question than whether Jesus was a helpful moral teacher: who is he? The four Gospel accounts present these sayings in different literary sequences; arranging them into a single escalating chronology is an editorial interpretation, not a measured historical sequence. Read each account on its own terms.
 
-## 3. He asks for one thing in return
+## 3. What the King asks of us
 
-If the subject is the Kingdom and the speaker is its King, the request is entry. And the price of entry is stated over and over, from different angles, and it is always the same: *everything you thought you were.*
+**[E]** Jesus calls people to follow him, deny themselves, take up their cross, and relinquish possessions when those possessions rule their lives (Matthew 16:24–25; 19:21; Luke 14:33). He welcomes children as examples of receiving the Kingdom (Mark 10:14–15). He also commands love of neighbor and enemy (Matthew 5:44; 22:37–40).
 
-"If anyone would come after me, let him deny himself and take up his cross and follow me. For whoever would save his life will lose it, but whoever loses his life for my sake will find it" (Matthew 16:24–25). "Sell what you possess and give to the poor… and come, follow me" (Matthew 19:21). "Whoever does not renounce all that he has cannot be my disciple" (Luke 14:33). The narrow gate. The rich young ruler. The seed that must die.
+**[I]** Surrender is not the destruction of one's personhood or an entrance fee that earns grace. It is relinquishing the claim to be one's own ultimate ruler. The invitation is to receive life from God and live differently in response. Jesus' calls to obedience are real, and his mercy is not a reward for having perfected ourselves.
 
-It is not a demand for religious performance. He is relentless against that — the whole of Matthew 23 is aimed at people who performed extremely well. It is a demand for surrender of the self as the centre. Give up what you are clutching, and receive what you cannot earn. He calls the result *life*, and he means it as a plain word.
+## 4. Mercy, judgment and suffering
 
-## 4. One variable decides every outcome
+**[E]** The father in the prodigal son parable welcomes the returning child (Luke 15:11–32). The tax collector seeking mercy is justified (Luke 18:9–14). Jesus prays for those crucifying him (Luke 23:34, a passage with a textual variant) and also warns of judgment (Matthew 25:31–46). He rejects the inference that victims of calamity were worse sinners (Luke 13:1–5; compare John 9:1–3).
 
-"Father, forgive them, for they know not what they do" (Luke 23:34) sits in the same corpus as "Depart from me, you cursed" (Matthew 25:41). Read one at a time, those look like two different men. Read together, they are two outputs of a single rule, and the rule is visible across all 329 passages without exception:
+**[I]** The hearer's response is an important thread: Jesus calls all to repentance and speaks seriously about refusing God's invitation. But mercy and judgment are not an exceptionless formula for predicting what happens to each person. Grace may precede a response; suffering is not proof of rejection. The text calls us toward humility, trust and accountability rather than a system for judging other people's standing with God.
 
-**The determining variable is the hearer's response.**
+## 5. Audiences and context
 
-Repentance is met with mercy — every time, immediately, without probation. The prodigal is embraced while still far off; the tax collector who will not lift his eyes goes home justified; the thief on the cross is promised paradise with no time to prove anything. Refusal is met with judgment — every time, and the harshest words in the corpus are reserved not for the obvious sinners but for those who heard, understood, and would not come. "You refuse to come to me that you may have life" (John 5:40).
+**[E]** Jesus addresses crowds in parables (Matthew 13:1–3), speaks privately with disciples (Mark 4:34), confronts religious leaders who neglect justice and mercy (Matthew 23:23), speaks to individuals, and prays to the Father (Luke 22:42).
 
-There is no third category. There is no one he wanted to condemn and no one he was unwilling to forgive. The severity and the tenderness are the same love meeting two different answers.
+**[I]** The audience matters. A warning to a hypocritical leader is not automatically the same message as an invitation to a weary person. These categories overlap, and Jesus can challenge crowds, rebuke disciples, and meet a religious leader personally (John 3). Read the setting before assuming to whom a saying applies.
 
-## 5. Three audiences, three voices
+## 6. The arc: invitation, urgency, grief and tenderness
 
-He does not speak to everyone the same way, and noticing this dissolves a lot of apparent contradiction.
+**[E]** The Gospels record invitations to follow, warnings and laments, Jesus' sorrow in Gethsemane (Matthew 26:36–41; Luke 22:42), and his risen greeting of peace and sending of disciples (John 20:21–23).
 
-To the **crowds** he speaks in parables, wisdom sayings, and invitations — "come to me, all who labour and are heavy laden" (Matthew 11:28). Open, generous, deliberately memorable.
+**[I]** The emotional arc used here is an editorial reading aid, not a psychological diagnosis or a claim that the accounts form a single chronological sequence. Gethsemane is a compelling hinge in this reading: Jesus prays in distress and yields his will to the Father. The resurrection does not erase that cost; it changes the horizon of the story. Read the cross and the resurrection together.
 
-To the **disciples** he speaks plainly about the mysteries of the kingdom, about what is coming, about his death, and about their failures — "how long am I to bear with you?" (Matthew 17:17). Private, direct, sometimes exasperated.
+## 7. The King who serves and gives his life
 
-To the **religious leaders** he speaks in confrontation — the woes of Matthew 23, "you are of your father the devil" (John 8:44). This is not loss of temper. It is a king addressing officials who have used their office to keep people out of the kingdom, and he tells them so.
+**[E]** Jesus contrasts the way rulers dominate others with greatness expressed in service, and speaks of giving his life as a ransom (Mark 10:42–45). At the supper he connects his blood with covenant and forgiveness, looking ahead to the Father's kingdom (Matthew 26:26–29). He gives a new commandment to love one another as he loved them (John 13:34–35).
 
-He never confuses the three. Someone who reads a word meant for the Pharisees as if it were addressed to a struggling seeker will get him exactly wrong, and vice versa.
-
-## 6. The arc: invitation, urgency, grief, tenderness
-
-Because the narrative is removed, one more thing becomes visible that is nearly impossible to see in the ordinary reading: **he is not calm.**
-
-The early Galilean words are an open door — *blessed are you, come, follow, listen*. The middle of the ministry turns urgent and pressing: *do you still not understand? O faithless generation. How long?* He knows how little time there is. Jerusalem is grief — weeping over the city that would not be gathered, "my soul is very sorrowful, even to death" (Matthew 26:38), and then the prayer in the garden. The words after the resurrection are quiet, almost gentle: *peace be with you; do not be afraid; feed my sheep; go and tell my brothers.*
-
-The hinge of the entire corpus is Gethsemane: "not my will, but yours be done" (Luke 22:42). Every passage before it leads there; every passage after it flows from it. It is not a theological statement. It is a man asking not to die and then choosing to. Whatever else one concludes about these words, the person speaking them cares about the outcome in a way that costs him.
-
-## 7. What is not there
-
-It is worth saying what he did *not* talk about, because the church has spent centuries on it. He builds no organisation. He lays out no systematic theology. He does not settle the questions the epistles later wrestle with. He does not describe the mechanism of the atonement, define the Trinity, or explain how faith and works fit together. He is not indifferent to those things — his followers were right to work them out — but they are not his subject.
-
-His subject is himself and the hearer's answer. Identity and invitation. Everything else is scaffolding.
+**[I]** The Kingdom is not a philosophy of efficient self-improvement. It is bound to the King who serves, gives himself, rises, and sends his followers. His followers are not commissioned to dominate other people in his name. These sayings have implications for atonement, worship, community, authority and ethics, without functioning as a complete systematic theology.
 
 ## 8. The one thing, in one sentence
 
-Having read all of it, in three languages, here is the plainest version we can find:
+**[I] Editorial summary — not a quotation from Jesus:**
 
-> **You were made for God, you broke it, and I am the repair.**
+> The King comes to restore people to the Father, calls us to receive and live under God's reign, gives himself for us, and sends us to love and serve until that reign is revealed in fullness.
 
-The kingdom language is *how* — God's rule, reasserting itself. The parables are pictures of what that looks like. The ethics are what life looks like inside the repaired relationship. The warnings are what happens if you refuse it. The "I am" statements are his credentials for making the offer at all. And underneath all of it:
-
-> God is not distant. God is not indifferent. God is not waiting for you to become worthy. But God is also not negotiable. There is one door, and he is it. The cost of entry is everything you thought you were — and what you get in exchange is everything you actually are.
+This is a proposed synthesis, not a substitute for his words. The Lord's Prayer offers a way to test it: honor the Father, seek his Kingdom and will, receive daily provision, forgive, and ask for deliverance (Matthew 6:9–13). Those petitions reach into the ordinary life of the reader.
 
 ## 9. How to read the rest of this repository
 
-Go to `text/` and read a book straight through — Mark is shortest, Matthew is fullest, John is where the claims are loudest. Read the modern English first for the sense, then the KJV for the weight, then the Greek if you can. Where a line surprises you, the other two layers are right beside it so you can check whether the surprise is in the translation or in him.
+Start with Mark 1:15, then read a Gospel in its own narrative setting. Compare the modern rendering with KJV and TR Greek; where the reading is condensed, consult the full biblical passage. The three source layers preserve the audited corpus, not a claim that every selection is exhaustive or free of editorial decisions.
 
-Then read `docs/notes/misunderstandings-and-hidden-themes.md`, which lists the sayings most often quoted out of the sentence they were in — *judge not*, *where two or three are gathered*, *be perfect*, *God so loved*, *the eye of a needle*, *the kingdom within you*, *take no thought*, *render to Caesar* — and what each actually says in context.
-
-And then decide what to do with him. That is the only response the corpus asks for.
+Then compare the notes in docs/notes/misunderstandings-and-hidden-themes.md and test this guide against the passages it invokes. Pay particular attention to places where your reading differs from ours. Agreement with the framework is not the aim; looking honestly at the text is.
 
 ---
 
-*Written September 2026 by Claude with Scotty, from the complete corpus, building on the analytical notes of April 2026. The words quoted are his; the reading is ours; the decision is yours.*
+*Original essay September 2026 by Claude with Scotty, building on April 2026 notes. Revised December 2026 in the human-led collaboration of Claude, Grok, Gemini and ChatGPT. Historical authorship and primary source provenance are preserved. This synthesis is editorial; the quotations belong to their cited texts.*

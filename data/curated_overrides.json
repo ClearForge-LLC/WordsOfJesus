@@ -1107,7 +1107,9 @@
       "reference": "Isaiah 29:3; Hosea 10:14",
       "note": "Weeps over Jerusalem in the exact siege vocabulary of Isaiah and Hosea — grieving the city that missed the moment of God's visitation."
     },
-    "verified": true
+    "verified": true,
+    "has_narrator_framing": true,
+    "spoken_text": "If only you had known on this day what would bring you peace — but now it is hidden from your eyes. Days will come upon you when your enemies will build an embankment against you, surround you, and close in on you from every side. They will dash you to the ground — you and your children within you — and will not leave one stone on another, because you did not recognize the time of your visitation."
   },
   "Luke 23:28–31": {
     "arc_phase": "grief",
@@ -1118,7 +1120,9 @@
       "reference": "Hosea 10:8",
       "note": "Quotes Hosea's cry to the mountains ('Fall on us!') on the road to Golgotha, warning of the coming judgment on Jerusalem."
     },
-    "verified": true
+    "verified": true,
+    "has_narrator_framing": true,
+    "spoken_text": "Daughters of Jerusalem, don't weep for me. Weep for yourselves and your children. Because the days are coming when people will say, 'Blessed are the barren women, the wombs that never bore, and the breasts that never nursed!' Then they will begin saying to the mountains, 'Fall on us!' and to the hills, 'Cover us!' Because if they do these things when the wood is green, what will happen when it is dry?"
   },
   "Luke 23:34": {
     "arc_phase": "grief",
@@ -1198,7 +1202,9 @@
       "reference": "Ezekiel 47:1–12; Isaiah 55:1; Zechariah 14:8",
       "note": "Spoken during the Feast of Tabernacles water-pouring rite: identifies Himself as the true Temple from which Ezekiel's life-giving river flows."
     },
-    "verified": true
+    "verified": true,
+    "has_narrator_framing": true,
+    "spoken_text": "If anyone is thirsty, let them come to me and drink. Whoever believes in me, as the Scripture has said, rivers of living water will flow from within them."
   },
   "John 8:12": {
     "arc_phase": "urgency",
@@ -1214,7 +1220,9 @@
       "reference": "Exodus 13:21; Isaiah 49:6",
       "note": "Spoken in the temple court lit by Tabernacles candelabras — claiming the pillar-of-fire presence and Isaiah's 'light for the nations.'"
     },
-    "verified": true
+    "verified": true,
+    "has_narrator_framing": true,
+    "spoken_text": "I am the light of the world. Whoever follows me will never walk in darkness but will have the light of life."
   },
   "John 10:11–18": {
     "arc_phase": "urgency",
@@ -1328,13 +1336,19 @@
     "ot_echo": {
       "reference": "Exodus 24:8; Jeremiah 31:31",
       "note": "'My blood of the new covenant' links Sinai's covenant blood in Exodus 24 to Jeremiah's promised new covenant."
-    }
+    },
+    "has_narrator_framing": true,
+    "spoken_text": "Take and eat — this is my body. ... All of you, drink from this. This is my blood of the new covenant, which is poured out for many for the forgiveness of sins. I tell you, I will not drink of this fruit of the vine from now on until that day when I drink it new with you in my Father's kingdom.",
+    "verified": false
   },
   "Matthew 28:18–20": {
     "ot_echo": {
       "reference": "Daniel 7:14",
       "note": "'All authority in heaven and on earth has been given to me' directly fulfills Daniel 7's vision of everlasting dominion given to the Son of Man over all nations."
-    }
+    },
+    "has_narrator_framing": true,
+    "spoken_text": "All authority in heaven and on earth has been given to me. Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to obey everything I have commanded you. And look — I am with you always, to the very end of the age.",
+    "verified": false
   },
   "Mark 4:11–12": {
     "ot_echo": {
@@ -1352,7 +1366,10 @@
     "ot_echo": {
       "reference": "Isaiah 53:10–12",
       "note": "'To give his life as a ransom for many' echoes Isaiah's Suffering Servant offering His life as a guilt offering for many."
-    }
+    },
+    "has_narrator_framing": true,
+    "spoken_text": "You know that those who are recognized as rulers of the Gentiles lord it over them, and their great ones exercise authority over them. But it must not be that way among you. Instead, whoever wants to become great among you must be your servant, and whoever wants to be first must be slave of all. For even the Son of Man did not come to be served but to serve, and to give His life as a ransom for many.",
+    "verified": false
   },
   "Luke 12:49–53": {
     "ot_echo": {
@@ -1575,5 +1592,55 @@
       "reference": "Ezekiel 36:26–27; Jeremiah 31:33; Joel 2:28",
       "note": "Fulfills the New Covenant promise of God's own Spirit dwelling within his people to teach and write truth on their hearts."
     }
+  },
+  "Matthew 26:42–46": {
+    "has_narrator_framing": true,
+    "spoken_text": "My Father, if this cup cannot pass unless I drink it, your will be done. ... Are you still sleeping and resting? Look — the hour has come, and the Son of Man is being handed over into the hands of sinners. Get up, let's go. Look — my betrayer is here.",
+    "verified": false
+  },
+  "Matthew 27:46": {
+    "has_narrator_framing": true,
+    "spoken_text": "My God, my God, why have you abandoned me?",
+    "verified": true
+  },
+  "Mark 5:36": {
+    "has_narrator_framing": true,
+    "spoken_text": "Don't be afraid — just believe.",
+    "verified": false
+  },
+  "Mark 6:50": {
+    "has_narrator_framing": true,
+    "spoken_text": "Take courage. It is I. Don't be afraid.",
+    "verified": false
+  },
+  "Mark 7:34": {
+    "has_narrator_framing": true,
+    "spoken_text": "Be opened!",
+    "verified": false
+  },
+  "Mark 8:29–30": {
+    "has_narrator_framing": true,
+    "spoken_text": "But who do you say I am?",
+    "verified": false
+  },
+  "Mark 14:41–42": {
+    "has_narrator_framing": true,
+    "spoken_text": "Still sleeping? Still resting? Enough — the hour has come. Look, the Son of Man is being betrayed into the hands of sinners. Get up, let's go — my betrayer is here.",
+    "verified": false
+  },
+  "Mark 15:34": {
+    "has_narrator_framing": true,
+    "spoken_text": "My God, my God, why have you abandoned me?",
+    "verified": false
+  },
+  "Luke 18:1–8": {
+    "has_narrator_framing": true,
+    "spoken_text": "Will not God bring about justice for His chosen ones who cry out to Him day and night? Will He keep putting them off? I tell you, He will bring them justice quickly. But when the Son of Man comes, will He find faith on the earth?",
+    "verified": false
+  },
+  "Luke 23:46": {
+    "has_narrator_framing": true,
+    "spoken_text": "Father, into your hands I commit my spirit.",
+    "verified": false
   }
 }

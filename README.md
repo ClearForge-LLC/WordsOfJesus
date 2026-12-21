@@ -1,8 +1,8 @@
 # Words of Jesus
 
-**Every recorded statement of Jesus Christ in the New Testament — 329 passages — in three layers: Textus Receptus Greek, the King James Version (1769), and a modern English rendering. Nothing added, nothing omitted, nothing paraphrased by narrators.**
+**329 curated New Testament passages containing the words of Jesus Christ, in three layers: Textus Receptus Greek, the King James Version (1769), and a modern English rendering. Selected parallel accounts are consolidated, and some dialogue is condensed; check the full passages in their biblical context.**
 
-**Status (2026-12-11):** dataset complete and audited (329 passages); non-destructive enrichment schema, 100% clean `spoken_text`, and steering documents (`docs/northstar.md`, `docs/architecture.md`, `docs/roadmap.md`) complete in clone and validated by `tools/enrich.py`.
+**Status (2026-12-11):** dataset complete and audited (329 passages); non-destructive enrichment schema, complete `spoken_text` coverage (not a guarantee of narrator-free text), and steering documents (`docs/northstar.md`, `docs/architecture.md`, `docs/roadmap.md`) complete in clone and validated by `tools/enrich.py`.
 
 ## Steering documents (read first)
 
