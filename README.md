@@ -1,8 +1,8 @@
 # Words of Jesus
 
-**Every recorded statement of Jesus Christ in the New Testament — 329 passages — in three layers: Textus Receptus Greek, the King James Version (1769), and a modern English rendering. Nothing added, nothing omitted, nothing paraphrased by narrators.**
+**329 curated New Testament passages containing the words of Jesus Christ, in three layers: Textus Receptus Greek, the King James Version (1769), and a modern English rendering. Selected parallel accounts are consolidated, and some dialogue is condensed; check the full passages in their biblical context.**
 
-**Status (2026-12-11):** dataset complete and audited (329 passages); non-destructive enrichment schema, 100% clean `spoken_text`, and steering documents (`docs/northstar.md`, `docs/architecture.md`, `docs/roadmap.md`) complete in clone and validated by `tools/enrich.py`.
+**Status (2026-12-11):** dataset complete and audited (329 passages); non-destructive enrichment schema, complete `spoken_text` coverage (not a guarantee of narrator-free text), and steering documents (`docs/northstar.md`, `docs/architecture.md`, `docs/roadmap.md`) complete in clone and validated by `tools/enrich.py`.
 
 ## Steering documents (read first)
 
@@ -19,7 +19,7 @@
 | [`docs/one-thing.md`](docs/one-thing.md) | **Start here.** A readable account of the single thread that runs through everything Jesus said. |
 | [`text/`](text/) | The words themselves, one file per book, in canonical order — Greek, KJV, modern English, with context and notes. |
 | [`data/passages.jsonl`](data/passages.jsonl) · [`data/passages.csv`](data/passages.csv) · [`data/books.json`](data/books.json) | The audited primary dataset in machine-readable form, one record per passage. Immutable. |
-| [`data/enrichments.jsonl`](data/enrichments.jsonl) · [`data/enrichments.schema.json`](data/enrichments.schema.json) | Non-destructive reading metadata keyed by `passage_id`: emotional arc phase, audience, narrator-free `spoken_text`, key Greek terms, Old Testament echoes, and ClearView v4.0 cross-links. |
+| [`data/enrichments.jsonl`](data/enrichments.jsonl) · [`data/enrichments.schema.json`](data/enrichments.schema.json) | Non-destructive reading metadata keyed by `passage_id`: emotional arc phase, audience, curated `spoken_text`, key Greek terms, Old Testament echoes, and ClearView v4.0 cross-links. |
 | [`tools/enrich.py`](tools/enrich.py) | Zero-dependency Python CLI (`init`, `validate`, `stats`) that scaffolds and fail-closed validates `data/enrichments.jsonl` against `data/passages.jsonl`. |
 | [`docs/notes/`](docs/notes/) | Analytical notes written with the whole corpus in context: the most common misreadings and the underlying message. |
 | [`docs/audits/`](docs/audits/) | The three audit records — Greek against the TR, KJV against the 1769 text, modern English against the Greek. |
@@ -32,7 +32,7 @@ The corpus was compiled in March–April 2026 by Scotty with Claude (Anthropic) 
 
 **Why Textus Receptus + KJV 1769?** This is a transparency and licensing choice, not a KJV-only polemic. Anchoring Layer 1 to the Textus Receptus allows Layer 1 (Greek) and Layer 2 (public-domain 1769 KJV) to align one-to-one without copyright restrictions, while every significant difference between the TR and modern critical editions (NA28/UBS) is flagged openly in `greek_notes` so any reader can weigh the manuscript evidence directly.
 
-**Dialogue framing & elisions:** In multi-turn conversations (especially in Mark, Luke, and John), the primary records in `data/passages.jsonl` sometimes retain short narrator speech tags (*"And Jesus said unto them..."*) or use `...` where intermediate narrative lines were omitted. Rather than mutating the audited primary records, clean uninterrupted speech for continuous reading and audio lives in `data/enrichments.jsonl` (`spoken_text`).
+**Dialogue framing & elisions:** In multi-turn conversations (especially in Mark, Luke, and John), the primary records in `data/passages.jsonl` sometimes retain short narrator speech tags (*"And Jesus said unto them..."*) or use `...` where intermediate narrative lines were omitted. Rather than mutating the audited primary records, the curated spoken selection for continuous reading and audio lives in `data/enrichments.jsonl` (`spoken_text`).
 
 Coverage: Matthew (164), Mark (73), Luke (43), John (34), Acts (5), Revelation (10). Synoptic parallels with materially different wording are recorded separately; near-identical parallels are recorded once under the fullest form.
 
