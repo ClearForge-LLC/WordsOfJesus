@@ -78,7 +78,7 @@
         "minimum": 1,
         "maximum": 19
       },
-      "description": "Cross-referenced section numbers in GalacticChristianity/clearview/ClearView_v4_0.md."
+      "description": "Cross-referenced section numbers in ClearView/ClearView_v4_0.md."
     },
     "key_terms": {
       "type": "array",
