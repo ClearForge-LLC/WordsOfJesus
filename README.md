@@ -42,6 +42,8 @@ Read `text/` like a book, or query `data/passages.jsonl` — each record has `bo
 
 The modern English layer is a translation, not a paraphrase; where it seems surprising, the Greek and the KJV are beside it so the reader can check. That is the point of three layers.
 
+**Where a line sounds familiar.** Scotty and Claude translated the modern English from the Textus Receptus, one or two passages at a time, and it was then reviewed against the Greek, as described above. The aim is plain modern English that is as accurate and honest as we can make it, as if Jesus were speaking today. It was not copied from any published translation. Some lines still read much like other modern versions. The same Greek often leads to the same English, and Claude's training included English Bibles, so some wording may echo one without either of us intending it. If a line looks wrong or needs another look, please [open an issue](https://github.com/ClearForge-LLC/WordsOfJesus/issues).
+
 ## Related
 
 - [`ClearForge-LLC/ClearView`](https://github.com/ClearForge-LLC/ClearView) — the ClearView framework, for which this corpus is the primary evidence.
