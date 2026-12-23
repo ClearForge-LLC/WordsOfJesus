@@ -38,7 +38,7 @@ Measured on Precision (`review/WordsOfJesus`) on 2026-12-11 with Python 3.12.3:
   data/enrichments.jsonl  (329 rows, validated against data/enrichments.schema.json)
                       │
                       ▼  (read-only cross-repo contract)
-  GalacticChristianity/site/build.py  (web app, chapbook, recording kit)
+  ClearView/site/build.py  (web app, chapbook, recording kit)
 ```
 
 ## 4. Architectural rulings in force
@@ -70,5 +70,5 @@ Authored on 2026-12-11 by Gemini (Neon) on Precision from measured outputs of `t
 
 ## 8. Security posture
 
-This repository contains public-domain scripture, open analytical notes, and zero-dependency Python stdlib validation tooling (`tools/enrich.py`). It holds no credentials, API keys, or internal database identifiers (the legacy PupPad project ID in `docs/project-spec.md` was scrubbed in P1). Downstream consumers (`GalacticChristianity/site/build.py`) read `data/` strictly read-only.
+This repository contains public-domain scripture, open analytical notes, and zero-dependency Python stdlib validation tooling (`tools/enrich.py`). It holds no credentials, API keys, or internal database identifiers (the legacy PupPad project ID in `docs/project-spec.md` was scrubbed in P1). Downstream consumers (`ClearView/site/build.py`) read `data/` strictly read-only.
 

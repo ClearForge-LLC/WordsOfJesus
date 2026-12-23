@@ -44,7 +44,7 @@ The modern English layer is a translation, not a paraphrase; where it seems surp
 
 ## Related
 
-- `ClearForge-LLC/GalacticChristianity` — the ClearView framework, for which this corpus is the primary evidence.
+- [`ClearForge-LLC/ClearView`](https://github.com/ClearForge-LLC/ClearView) — the ClearView framework, for which this corpus is the primary evidence.
 - Scripture quoted from the KJV is public domain. The Greek text is the Textus Receptus. The modern English layer, context sentences, notes, and analytical documents are © 2026 Scotty / ClearForge LLC and may be quoted freely with attribution.
 
 *The words are His. Everything else here is scaffolding.*

@@ -29,7 +29,7 @@ Phases are dependency-ordered with checkable exit gates. Work orders follow `rep
 **Exit gate**
 - `docs/notes/clearview-convergence.md` archived under `docs/history/` (invariant 4).
 - `python3 tools/enrich.py validate` exits `0` with 329/329 1:1 parity and `0` missing `spoken_text` (invariants 2, 5).
-- Downstream `GalacticChristianity/site/tests/test_build.py` passes all cross-repo parity and chapbook checks.
+- Downstream `ClearView/site/tests/test_build.py` passes all cross-repo parity and chapbook checks.
 
 ### P2 — Remaining Verification, OT Echo Expansion & Scope Decision (Next)
 
@@ -38,7 +38,7 @@ Phases are dependency-ordered with checkable exit gates. Work orders follow `rep
 
 **Exit gate**
 - Owner ruling recorded on open question #1 (`docs/architecture.md` §5).
-- `python3 tools/enrich.py validate` exits `0` and downstream `GalacticChristianity/site/tests/test_build.py` passes cleanly.
+- `python3 tools/enrich.py validate` exits `0` and downstream `ClearView/site/tests/test_build.py` passes cleanly.
 - Steering docs ratified by the owner and PR merged into `main`.
 
 ## 3. Reconciliation — plan versus built
@@ -67,6 +67,6 @@ P0 Primary Corpus & Audit (done) ──► P1 Hygiene & 329/329 Enrichments (don
 ```
 
 - **Where risk concentrates:** Silent drift between `data/passages.jsonl` and `data/enrichments.jsonl` during manual curation (mitigated by fail-closed `tools/enrich.py validate`).
-- **What runs in parallel:** Expanding OT echoes and promoting `draft` rows to `verified` runs in parallel with `GalacticChristianity/site/` UI polish.
+- **What runs in parallel:** Expanding OT echoes and promoting `draft` rows to `verified` runs in parallel with `ClearView/site/` UI polish.
 - **Human-track, not code:** Owner ruling on open question #1 (Acts 20:35, 1 Cor 11:24–25, 2 Cor 12:9) and PR review/merge into upstream `main`.
 
